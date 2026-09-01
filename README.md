@@ -15,7 +15,7 @@ Stuck on a LeetCode problem? LeetCode Gemini Hints is a simple, powerful Chrome 
 Follow these steps carefully to get the extension up and running in your browser.
 
 ### Step 1: Download the Extension Files
-
+  
 1.  Go to the main page of this GitHub repository.
 2.  Click the green `<> Code` button.
 3.  Select **Download ZIP** from the dropdown menu.
