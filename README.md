@@ -21,7 +21,7 @@ Follow these steps carefully to get the extension up and running in your browser
 3.  Select **Download ZIP** from the dropdown menu.
 
 
-### Step 2: Unpack the ZIP File
+### Step 2: Unpack the ZIP File.    
 
 1.  Locate the downloaded `.zip` file on your computer.
 2.  Unzip or extract its contents into a permanent folder that you won't delete. For example, you could create a folder named `chrome-extensions` in your Documents.
